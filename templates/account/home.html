@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 450px;
+            padding: 45px 30px;
+            text-align: center;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            color: #111827;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #6b7280;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        a {
+            display: block;
+            padding: 14px;
+            margin-top: 12px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .register {
+            background: #2563eb;
+            color: white;
+        }
+
+        .login {
+            border: 1px solid #d1d5db;
+            color: #374151;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Добро пожаловать!</h1>
+
+        <p>
+            Создайте аккаунт, подтвердите свою электронную почту
+            и начните пользоваться сервисом.
+        </p>
+
+        <a href="{% url 'register' %}" class="register">
+            Зарегистрироваться
+        </a>
+
+        <a href="#" class="login">
+            Войти
+        </a>
+    </div>
+
+</body>
+</html>
